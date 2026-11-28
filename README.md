@@ -25,8 +25,15 @@ Tech Stack
 **Local server:** XAMPP
 **Frontend:** HTML, CSS, JavaScript
 **Screenshots**
+**Non-Admin:**
+
 <img width="1905" height="962" alt="image" src="https://github.com/user-attachments/assets/23ba3f11-979c-4467-b414-57e495cdcca1" />
 <img width="1902" height="945" alt="image" src="https://github.com/user-attachments/assets/be567cb7-9207-4a38-962b-66da955b0962" />
+
+**Admin**
+<img width="1895" height="947" alt="image" src="https://github.com/user-attachments/assets/ef84ff13-a94b-4ba8-96b0-0b572fcffcb9" />
+<img width="1905" height="957" alt="image" src="https://github.com/user-attachments/assets/b96d735c-519b-409c-b119-9ff6542c7eca" />
+
 **How to Run Locally**
 Install XAMPP and start Apache and MySQL.
 Copy this project folder into xampp/htdocs/.
