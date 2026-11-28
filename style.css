@@ -1,0 +1,435 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css?family=Poppins:400,500,600,700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family:'Poppins', sans-serif;
+  
+}
+
+::selection {
+  color: #000;
+  background: #fff;
+}
+
+nav {
+  position: fixed;
+  background: #1b1b1b;
+  width: 100%;
+  padding: 10px 0;
+  z-index: 12;
+}
+
+nav .menu {
+  max-width: 1250px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+}
+
+.menu .logo a {
+  text-decoration: none;
+  color: #fff;
+  font-size: 34px;
+  font-weight: 800;
+}
+
+.menu ul {
+  display: inline-flex;
+}
+
+.menu ul li {
+  list-style: none;
+  margin-left: 7px;
+}
+
+.menu ul li:first-child {
+  margin-left: 0px;
+}
+
+.menu ul li a {
+  text-decoration: none;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 500;
+  padding: 8px 15px;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+.menu ul li a:hover {
+  background: #fff;
+  color: black;
+}
+
+.img {
+  background: url('img1.png') no-repeat;
+  width: 100%;
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.img::before {
+  content: '';
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+.center {
+  position: absolute;
+  top: 52%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 100%;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.center .title {
+  color: #fff;
+  font-size: 55px;
+  font-weight: 600;
+}
+
+.center .sub_title {
+  color: #fff;
+  font-size: 52px;
+  font-weight: 600;
+}
+
+.center .btns {
+  margin-top: 20px;
+}
+
+.center .btns button {
+  height: 55px;
+  width: 170px;
+  border-radius: 5px;
+  border: none;
+  margin: 0 10px;
+  border: 2px solid white;
+  font-size: 20px;
+  font-weight: 500;
+  padding: 0 10px;
+  cursor: pointer;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.center .btns button:first-child {
+  color: #fff;
+  background: none;
+}
+
+.btns button:first-child:hover {
+  background: white;
+  color: black;
+}
+
+.center .btns button:last-child {
+  background: white;
+  color: black;
+}
+
+footer {
+  background-color: #333;
+  color: white;
+  padding: 20px 100px;
+  text-align: left;
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:space-around;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+body {
+  font-family: 'Poppins', 'sans-serif';
+}
+
+.features-container {
+  display: flex;
+  justify-content: space-between; /* or space-around for additional spacing */
+  width: 100%;
+  margin-top: 50px;
+}
+
+.row {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.feature-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 30%; /* Adjust this width as needed */
+}
+
+.feature-image {
+  width: 100%;
+  height: auto;
+}
+
+.feature-name {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.start-now-button {
+  margin-top: 10px;
+}
+body {
+  margin: 0;
+  padding: 0;
+  font-family:'Poppins', 'sans-serif';
+}
+.hero-container {
+  position: relative;
+  width: 100%;
+  height: 100vh; /* Adjust the height based on your design */
+  overflow: hidden;
+}
+
+video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Ensure the video covers the entire container */
+}
+
+.center {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 3; /* Set z-index higher than the video to make content appear above */
+  text-align: center;
+  color: #fff;
+}
+
+body {
+  font-family: 'Poppins', 'sans-serif';
+  background-color: #fff;
+  margin: 0;
+  padding: 0;
+}
+
+.main-container {
+  width: 100%;
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 10px;
+  text-align: center;
+  box-sizing: border-box;
+  max-width: 1500px;
+  margin: 0px auto;
+}
+
+h2 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+h3 {
+  margin-bottom: 20px;
+}
+
+.additional-feature-container {
+  display: flex;
+  gap: 5px; /* Adjusted the gap between the boxes */
+  flex-wrap: wrap;
+}
+
+.additional-feature {
+  flex: 1; /* Adjusted the width of the boxes */
+  background-color: #333;
+  color: #fff;
+  border-radius: 10px;
+  padding: 70px;
+  margin-bottom: 0px; /* Reduced the margin-bottom */
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start; /* Left-align the content */
+}
+
+.additional-feature i {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.additional-feature-heading {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.additional-feature-para {
+  font-size: 18px;
+  line-height: 1.5;
+  text-align: left; /* Left-align the paragraphs */
+}
+
+
+
+
+/*  styles for the comment box */
+.comment-box {
+  position: relative; /* Added to set positioning context */
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  margin: 0px auto;
+  width: 97.5%;
+  max-width: 1500px;
+  background-color: #333;
+  padding: 50px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  box-sizing: border-box;
+}
+
+.comment-heading {
+  font-size: 20px;
+  color: white;
+  margin-left: 10px;
+}
+
+.comment-image {
+  position: absolute; /* Added to position the image */
+  top: 50%; /* Adjust vertical positioning */
+  right: 10px; /* Adjust horizontal positioning */
+  transform: translateY(-50%); /* Center vertically */
+  width: 40%; /* Adjust width to maintain aspect ratio */
+  height: 100%;
+  max-width: calc(100% - 50px); /* Ensure the image doesn't overflow the container */
+  max-height: 80%; /* Set maximum height */
+  overflow: hidden; /* Ensure image remains within its container */
+}
+
+
+
+.comment-details {
+  text-align: left;
+  margin-left: 10px;
+}
+
+.comment-text {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  font-size: 16px;
+  font-weight: light;
+  color: white;
+  text-align: left;
+  line-height: 1.5;
+  max-width: 50%;
+}
+ /* build self confidence part */
+.content-row {  
+  display: flex;
+  justify-content: center;
+  margin: 20px auto;
+  width: 100%;
+  max-width: 1500px;
+}
+
+.content-container {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.content-box {
+  flex: 0 0 48%;
+  background-color: #333;
+  padding: 90px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  box-sizing: border-box;
+  margin: 0 10px; /* Adjust the margin to add space between the boxes */
+}
+
+.content-heading {
+  font-family: 'Poppins', sans-serif;
+  font-size: 22px;
+  font-weight: bold;
+  color: white;
+}
+
+.content-para {
+  font-family: 'Poppins', sans-serif;
+  font-size: 20px;
+  color: white;
+  margin-top: 10px;
+}
+
+.content-box-below-hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0px auto; /* Adjust the margin to get white line below the hero section or not */
+  width: 100%;
+  max-width: 1500px;
+  background-color: #333;
+  padding: 50px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  box-sizing: border-box;
+}
+
+.content-left {
+  flex: 1;
+}
+
+.content-right {
+  flex: 1;
+  text-align: right;
+}
+
+.content-heading {
+  font-family: 'Poppins', sans-serif;
+  font-size: 28px;
+  font-weight: bold;
+  color: white;
+}
+
+.content-para {
+  font-family: 'Poppins', sans-serif;
+  font-size: 18px;
+  color: white;
+  margin-top: 10px;
+}
+
+.content-right img {
+  max-width: 100%; /* Ensure the image does not exceed the container width */
+  height: auto; /* Maintain aspect ratio */
+}
+
